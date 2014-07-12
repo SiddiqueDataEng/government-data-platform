@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ToolsVersion="4.0">
+  <DeploymentModel>Project</DeploymentModel>
+  <ProductVersion>16.0.5035.3</ProductVersion>
+  <SchemaVersion>9.0.1.0</SchemaVersion>
+  <State>$base64$PFNvdXJjZUNvbnRyb2xJbmZvIHhtbG5zOnhzZD0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEiIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zOmRkbDI9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDAzL2VuZ2luZSIgLz4=</State>
+  <Database>
+    <Name>Government_Data_Platform.database</Name>
+    <FullPath>Government_Data_Platform.database</FullPath>
+  </Database>
+  <DataSources />
+  <DataSourceViews />
+  <DeploymentModelSpecificContent>
+    <Manifest>
+      <SSIS:Project SSIS:ProtectionLevel="EncryptSensitiveWithUserKey" xmlns:SSIS="www.microsoft.com/SqlServer/SSIS">
+        <SSIS:Properties>
+          <SSIS:Property SSIS:Name="ID">{G1H2I3J4-K5L6-M7N8-O9P0-Q1R2S3T4U5V6}</SSIS:Property>
+          <SSIS:Property SSIS:Name="Name">Government_Data_Platform</SSIS:Property>
+          <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+          <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+          <SSIS:Property SSIS:Name="VersionBuild">0</SSIS:Property>
+          <SSIS:Property SSIS:Name="VersionComments">Government Data Integration and Citizen Services Platform</SSIS:Property>
+          <SSIS:Property SSIS:Name="CreationDate">2026-02-03T00:00:00</SSIS:Property>
+          <SSIS:Property SSIS:Name="CreatedBy">SSIS Enterprise Solutions</SSIS:Property>
+          <SSIS:Property SSIS:Name="Description">Comprehensive government data integration platform for multi-agency collaboration and citizen services</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA</SSIS:Property>
+          <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
+        </SSIS:Properties>
+        <SSIS:Packages>
+          <SSIS:Package SSIS:Name="01_Extract_Federal_Data.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="02_Extract_State_Data.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="03_Extract_Local_Data.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="04_Extract_Citizen_Data.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="05_Citizen_Services_Analytics.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="06_Policy_Impact_Analysis.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="07_Compliance_Reporting.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="08_Performance_Analytics.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="09_Open_Data_Publishing.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="10_Master_Government_Orchestrator.dtsx" SSIS:EntryPoint="1" />
+        </SSIS:Packages>
+        <SSIS:ConnectionManagers>
+          <SSIS:ConnectionManager SSIS:Name="CM.GovernmentDB.ConnectionString" SSIS:CreationName="OLEDB" SSIS:SSIS:ObjectName="GovernmentDB">
+            <SSIS:Properties>
+              <SSIS:Property SSIS:Name="ConnectionString">Data Source=GOV-SERVER;Initial Catalog=GovernmentDataDB;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;</SSIS:Property>
+            </SSIS:Properties>
+          </SSIS:ConnectionManager>
+        </SSIS:ConnectionManagers>
+      </SSIS:Project>
+    </Manifest>
+  </DeploymentModelSpecificContent>
+</Project>
